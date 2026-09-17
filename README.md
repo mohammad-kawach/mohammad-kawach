@@ -2,102 +2,44 @@
 
 # Hi, I'm Mohammad Kawash 👋
 
-### Software Engineer | AI Master Student | Full-Stack & AI Developer
+### Software Engineer · AI Master's Student · Full-Stack & AI Developer
 
-I build practical software solutions with a focus on **enterprise systems**, **AI applications**,  
-**database-driven software**, and **industrial automation**.
+Building **software, intelligent systems & practical AI applications**.
 
-📍 Cottbus, Germany  
-🎓 M.Sc. Artificial Intelligence — BTU Cottbus  
-💼 Software Developer — ProSaldo GmbH  
-
-</div>
-
----
-
-<div align="center">
-
-<a href="https://mohammadkawash.vercel.app/">
-  <img src="https://img.shields.io/badge/Portfolio-FF5722?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio" />
-</a>
-<a href="mailto:mohammad.kawash@proton.me">
-  <img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=protonmail&logoColor=white" alt="Email" />
-</a>
-<a href="https://www.linkedin.com/in/mohammad-kawach/">
-  <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
-</a>
-<a href="https://www.codewars.com/users/mohammad-kawash/">
-  <img src="https://img.shields.io/badge/Codewars-B1361E?style=for-the-badge&logo=codewars&logoColor=white" alt="Codewars" />
-</a>
-
-</div>
+📍 Cottbus, Germany
+🎓 M.Sc. Artificial Intelligence — BTU Cottbus
+💼 Software Developer — ProSaldo GmbH
 
 <br>
 
-<div align="center">
-  <img src="https://komarev.com/ghpvc/?username=mohammad-kawach&color=36BCF7&style=flat-square" alt="Profile Views" />
+<a href="https://mohammadkawash.vercel.app/">
+  <img src="https://img.shields.io/badge/Portfolio-FF5722?style=for-the-badge&logo=vercel&logoColor=white" />
+</a>
+<a href="mailto:mohammad.kawash@proton.me">
+  <img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=protonmail&logoColor=white" />
+</a>
+<a href="https://www.linkedin.com/in/mohammad-kawach/">
+  <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" />
+</a>
+<a href="https://www.codewars.com/users/mohammad-kawash/">
+  <img src="https://img.shields.io/badge/Codewars-B1361E?style=for-the-badge&logo=codewars&logoColor=white" />
+</a>
+
+<br><br>
+
+<img src="https://komarev.com/ghpvc/?username=mohammad-kawach&color=36BCF7&style=flat-square" />
+
 </div>
 
 ---
 
-## 🙋‍♂️ About Me
+## 👨‍💻 About Me
 
-I am a **Software Engineer** and **AI Master Student** at **BTU Cottbus**, Germany.
+Software Engineer working with **backend systems, databases and enterprise software**, while pursuing an **M.Sc. in Artificial Intelligence** at BTU Cottbus.
 
-My main interests are building reliable software systems, working with modern backend and database technologies, and applying **Artificial Intelligence** to real-world problems such as automation, data processing, and intelligent enterprise software.
-
-Currently, I work on internal enterprise software and **Monkey Office** maintenance at **ProSaldo GmbH**, where I deal with software development, databases, accounting-related systems, and long-term software maintainability.
+Interested in the intersection of **Software Engineering × AI × Embedded/Edge Systems**.
 
 ---
-
-## 🚀 What I Do
-
-- Develop and maintain enterprise software systems
-- Work with backend technologies, databases, and internal tools
-- Build full-stack web applications
-- Explore AI, machine learning, and automation use cases
-- Improve legacy systems and connect them with modern technologies
-- Work with accounting, tax, and business software processes
-
----
-
-## 💼 Work Experience
-
-### Software Developer — ProSaldo GmbH  
-*Cottbus, Germany | Oct 2025 — Present*
-
-- Developing and maintaining internal enterprise software.
-- Working on **Monkey Office**, a tax and accounting software solution.
-- Using technologies such as **Xojo**, **C#**, **CubeSQL**, **PostgreSQL**, and **MongoDB**.
-- Improving database performance, software maintainability, and internal development workflows.
-- Supporting modernization efforts around existing business software systems.
-
-### Working Student — Audiotakes GmbH  
-*Berlin, Germany | Apr 2025 — Jun 2025*
-
-- Built backend and web application features using **Laravel** and **PHP**.
-- Worked with **Livewire**, **TailwindCSS**, and modern web development practices.
-- Implemented features according to design and technical requirements.
-
-### Front-End Developer — INNOVURA  
-*Remote | Mar 2022 — Sep 2022*
-
-- Developed Jira add-ons and plugins using **React.js**, **Next.js**, and **Node.js**.
-- Built responsive user interfaces and improved frontend performance.
-- Worked on modern web application components and integrations.
-
----
-<!--
-## 💻 Featured Projects
-
-- **[Project Name 1](https://github.com/mohammad-kawash/repo-link)** — A brief description of what this AI or Full-Stack project does and the problem it solves. *(Tech: Python, PyTorch, React)*
-- **[Project Name 2](https://github.com/mohammad-kawash/repo-link)** — A brief description of this enterprise tool, database architecture, or web application. *(Tech: C#, .NET, PostgreSQL)*
-- **[Project Name 3](https://github.com/mohammad-kawash/repo-link)** — An automation script or machine learning model you built for a real-world use case. *(Tech: Node.js, MongoDB, Docker)*
-
-*(Feel free to check out my repositories below for more!)*
-
----
--->
 
 ## 🛠 Tech Stack
 
@@ -142,7 +84,7 @@ Currently, I work on internal enterprise software and **Monkey Office** maintena
   <img src="https://img.shields.io/badge/CubeSQL-0066CC?style=flat-square&logo=database&logoColor=white" />
 </p>
 
-### AI, Data & Tools
+### AI & Data
 
 <p>
   <img src="https://img.shields.io/badge/Machine%20Learning-102230?style=flat-square&logo=python&logoColor=white" />
@@ -153,7 +95,7 @@ Currently, I work on internal enterprise software and **Monkey Office** maintena
   <img src="https://img.shields.io/badge/NumPy-013243?style=flat-square&logo=numpy&logoColor=white" />
 </p>
 
-### DevOps & Development Tools
+### DevOps & Tools
 
 <p>
   <img src="https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white" />
@@ -166,47 +108,9 @@ Currently, I work on internal enterprise software and **Monkey Office** maintena
 
 ---
 
-## 🎓 Education
+## 🔭 Currently Exploring
 
-### M.Sc. Artificial Intelligence — BTU Cottbus  
-*Germany | 2024 — Present*
-
-Focus areas:
-- Machine Learning
-- Large Language Models
-- Computer Vision
-- Industrial Automation
-- Explainable AI
-- Data-driven software systems
-
-### B.Sc. Informatics — Homs University  
-*Syria | 2017 — 2022*
-
-Focus areas:
-- Software Engineering
-- Algorithms
-- Data Structures
-- Web Development
-- Database Systems
-
----
-
-## 🎯 Current Interests
-
-- Explainable AI for real-world software systems
-- Industrial automation and intelligent maintenance
-- AI-assisted enterprise software
-- Backend engineering with **C#**, **.NET**, and databases
-- MongoDB and modern data access patterns
-- Combining AI with existing business software workflows
-
----
-
-## 🌍 Languages
-
-- Arabic — Native
-- English — Fluent
-- German — B1 / Intermediate
+`Explainable AI` · `Edge AI` · `Computer Vision` · `Embedded Systems` · `.NET`
 
 ---
 
@@ -241,7 +145,9 @@ Focus areas:
 ## 📈 Contribution Activity
 
 <div align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=mohammad-kawach&amp;theme=github-compact&amp;hide_border=true&amp;area=true" alt="GitHub Activity Graph" />
+
+<img src="https://github-readme-activity-graph.vercel.app/graph?username=mohammad-kawach&amp;theme=github-compact&amp;hide_border=true&amp;area=true" alt="GitHub Activity Graph" />
+
 </div>
 
 ---
@@ -249,7 +155,9 @@ Focus areas:
 ## 📌 Profile Summary
 
 <div align="center">
-  <img src="https://profilekit.vercel.app/api/stack?cards=stats%2Clanguages&amp;username=mohammad-kawach&amp;theme=dark&amp;gap=12&amp;stats.card_width=800&amp;languages.card_width=800" alt="GitHub Profile Summary" />
+
+<img src="https://profilekit.vercel.app/api/stack?cards=stats%2Clanguages&amp;username=mohammad-kawach&amp;theme=dark&amp;gap=12&amp;stats.card_width=800&amp;languages.card_width=800" alt="GitHub Profile Summary" />
+
 </div>
 
 ---
@@ -258,8 +166,8 @@ Focus areas:
 
 ### Let's Connect 🤝
 
-Portfolio: [mohammadkawash.vercel.app](https://mohammadkawash.vercel.app)  
-Email: [mohammad.kawash@proton.me](mailto:mohammad.kawash@proton.me)  
-LinkedIn: [linkedin.com/in/mohammad-kawash](https://www.linkedin.com/in/mohammad-kawash)
+[Portfolio](https://mohammadkawash.vercel.app) ·
+[LinkedIn](https://www.linkedin.com/in/mohammad-kawach/) ·
+[Email](mailto:mohammad.kawash@proton.me)
 
 </div>
