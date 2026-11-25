@@ -122,7 +122,7 @@ Interested in the intersection of **Software Engineering × AI × Embedded/Edge 
 
 <br/>
 
-<img src="https://streak-stats.vercel.app/?user=mohammad-kawach&amp;theme=great-gatsby" alt="GitHub Streak" />
+<img src="https://streak-stats.demolab.com/?user=mohammad-kawach&amp;theme=great-gatsby" alt="GitHub Streak" />
 
 <br/>
 
