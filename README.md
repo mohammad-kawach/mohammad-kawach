@@ -146,7 +146,7 @@ Interested in the intersection of **Software Engineering × AI × Embedded/Edge 
 
 <div align="center">
 
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=mohammad-kawach&amp;theme=github-compact&amp;hide_border=true&amp;area=true" alt="GitHub Activity Graph" />
+<img src="https://github-readme-activity-graph.ashutosh-dwivedi0710.workers.dev/graph?username=mohammad-kawach&amp;theme=github-compact&amp;hide_border=true&amp;area=true" alt="GitHub Activity Graph" />
 
 </div>
 
